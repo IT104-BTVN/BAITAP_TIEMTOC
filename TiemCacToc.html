@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Tiệm Cắt Tóc Gió</title>
+</head>
+<body>
+  <header>
+    <h1>Tiệm Cắt Tóc Gió</h1>
+    <nav>
+      <a href="#tim-kieu-toc">Tìm kiểu tóc</a> |
+      <a href="#dich-vu">Dịch vụ</a> |
+      <a href="#dat-lich">Đặt lịch</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="tim-kieu-toc">
+      <h2>Tìm kiểu tóc</h2>
+      <form>
+        <input type="text" placeholder="Nhập tên kiểu tóc (VD: Layer, Bob...)">
+        <button type="submit">Tìm</button>
+      </form>
+      <ul>
+        <li><a href="kieu-toc-ngan.html">Kiểu tóc ngắn</a></li>
+        <li><a href="kieu-toc-dai.html">Kiểu tóc dài</a></li>
+      </ul>
+    </section>
+
+    <section id="dich-vu">
+      <h2>Dịch vụ của tiệm</h2>
+      <article>
+        <ul>
+          <li>Cắt tóc</li>
+          <li>Gội đầu</li>
+          <li>Uốn tóc</li>
+          <li>Nhuộm tóc</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="lich-da-kin">
+      <h2>Lịch đã kín (Tránh đặt trùng)</h2>
+      <table border="1">
+        <tr>
+          <th>Giờ</th>
+          <th>Lưu Xuân Hoàng Nguyên</th>
+          <th>Lê Hà Thanh Sang</th>
+        </tr>
+        <tr>
+          <td>10:00</td>
+          <td>Đã kín</td>
+          <td>Trống</td>
+        </tr>
+        <tr>
+          <td>14:00</td>
+          <td>Trống</td>
+          <td>Đã kín</td>
+        </tr>
+      </table>
+    </section>
+
+    <section id="dat-lich">
+      <h2>Đặt lịch</h2>
+      <form action="dat-lich.php" method="post">
+        <label for="ten">Tên:</label>
+        <input type="text" id="ten" name="ten" required><br>
+
+        <label for="phone">Số điện thoại:</label>
+        <input type="tel" id="phone" name="phone" required><br>
+
+        <p>Chọn thợ:</p>
+        <input type="radio" id="tho-nguyen" name="tho" value="nguyen" required>
+        <label for="tho-nguyen">Lưu Xuân Hoàng Nguyên</label><br>
+        <input type="radio" id="tho-sang" name="tho" value="sang">
+        <label for="tho-sang">Lê Hà Thanh Sang</label><br>
+
+        <label for="ngay">Ngày:</label>
+        <input type="date" id="ngay" name="ngay" required><br>
+
+        <label for="gio">Giờ:</label>
+        <input type="time" id="gio" name="gio" required><br>
+
+        <p>Chọn dịch vụ:</p>
+        <input type="checkbox" name="dv" value="cat"> Cắt
+        <input type="checkbox" name="dv" value="goi"> Gội
+        <input type="checkbox" name="dv" value="uon"> Uốn
+        <input type="checkbox" name="dv" value="nhuom"> Nhuộm<br>
+
+        <label for="ghi-chu">Ghi chú:</label><br>
+        <textarea id="ghi-chu" name="ghi-chu" rows="3" cols="40"></textarea><br>
+
+        <input type="submit" value="Đặt lịch">
+      </form>
+    </section>
+
+    <aside>
+      <p>Lưu ý: Khách vui lòng nhập đủ SĐT và xem bảng lịch đã kín trước khi đặt.</p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>Địa chỉ quán: 123ABC 67YXC TPHCM | Liên hệ: 06767676767</p>
+  </footer>
+</body>
+</html>
